@@ -1,0 +1,4 @@
+[server]
+# The watcher scans every transformers module and fills the log with harmless errors.
+fileWatcherType = "none"
+maxUploadSize = 30
